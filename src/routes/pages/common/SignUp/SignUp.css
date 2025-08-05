@@ -1,0 +1,137 @@
+body {
+  background: #f5f5f7;
+  margin: 0;
+  font-family: 'Noto Sans KR', 'Pretendard', Arial, sans-serif;
+}
+
+.signup-main-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.signup-logo-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 32px;
+  margin-bottom: 10px;
+}
+
+.signup-main-logo {
+  width: 48px;
+  height: 48px;
+  margin-right: 12px;
+}
+
+.signup-main-title {
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* 가로폭 넓게 */
+.signup-main-contents {
+  width: 500px;         /* (이전 430px → 500px) */
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.signup-main-headline {
+  font-size: 40px;
+  font-weight: 700;
+  margin: 32px 0 12px 0;
+}
+
+.signup-main-desc {
+  color: #444;
+  font-size: 16px;
+  margin-bottom: 28px;
+}
+
+.signup-main-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 8px;
+}
+
+/* input 세로는 더 짧게, 가로는 더 넓게 */
+.signup-main-input {
+  width: 100%;
+  font-size: 17px;
+  padding: 12px 18px;      /* 상하 12px, 좌우 18px */
+  border: 1.5px solid #222;
+  border-radius: 6px;
+  outline: none;
+  background: #fff;
+  font-family: inherit;
+  box-sizing: border-box;
+  transition: border 0.15s;
+}
+
+.signup-main-input:focus {
+  border: 2px solid #111;
+}
+
+.signup-main-input-wrap {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.signup-main-eye-btn {
+  background: none;
+  border: none;
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 22px;
+  color: #777;
+  cursor: pointer;
+  padding: 0;
+}
+
+.signup-main-btn {
+  width: 100%;
+  background: #111;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  padding: 16px 0;
+  border: none;
+  border-radius: 8px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background 0.16s;
+}
+
+.signup-main-btn:hover {
+  background: #222;
+}
+
+.signup-main-bottom {
+  text-align: center;
+  color: #888;
+  font-size: 15px;
+  margin-top: 32px;
+  margin-bottom: 36px;
+  width: 100%;
+}
+
+.signup-main-login-link {
+  color: #ef6464;
+  text-decoration: none;
+  font-weight: bold;
+  margin-left: 2px;
+}
+
+.signup-main-login-link:hover {
+  text-decoration: underline;
+}

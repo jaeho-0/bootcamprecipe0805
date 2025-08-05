@@ -1,0 +1,55 @@
+import React from "react";
+import PaginationPresenter from "../../../compoents/pagination/PaginationPresenter";
+import RecipeListContainer from "../../../compoents/recipe/RecipeListContainer";
+import "./Main.css";
+
+const MainPresenter = ({
+  recipes,
+  searchKeyword,
+  onSearchInputChange,
+  onSearch,
+  page,
+  setPage,
+  itemsPerPage,
+}) => {
+  const totalPages = Math.ceil(recipes.length / itemsPerPage);
+  const startIdx = (page - 1) * itemsPerPage;
+  const currentRecipes = recipes.slice(startIdx, startIdx + itemsPerPage);
+
+  return (
+    <div>
+      <section className="main-search-section">
+        <div className="main-search-box">
+          <span className="main-search__icon">🔍</span>
+          <input
+            type="text"
+            className="main-search__input"
+            placeholder="레시피 검색"
+            value={searchKeyword}
+            onChange={onSearchInputChange}
+            onKeyDown={(e) => {
+              if (e.key === "Enter") onSearch();
+            }}
+          />
+          <button
+            onClick={onSearch}
+            className="main-search__plus-btn"
+            type="button"
+          >
+            +
+          </button>
+        </div>
+      </section>
+
+      <RecipeListContainer recipes={currentRecipes} />
+
+      <PaginationPresenter
+        totalPages={totalPages}
+        currentPage={page}
+        onPageChange={setPage}
+      />
+    </div>
+  );
+};
+
+export default MainPresenter;
